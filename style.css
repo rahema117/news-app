@@ -1,0 +1,81 @@
+:root{
+    --main-color:#22C55E;
+    --secondar-color:#1c2742;
+    --main-font :  font-family: "Scope One", serif;
+
+
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--secondar-color);
+}
+
+h1, h2, h3 {
+    font-family: 'Oswald', sans-serif;
+}
+
+
+.navbar{
+     background-color: white;
+}
+.navbar .nav-link{
+    color: var(--secondar-color);
+    font-size: 1.5rem;
+     font-family: 'Montserrat', sans-serif;
+}
+.navbar-nav .nav-link.active{
+    color: var(--main-color);
+}
+
+
+.live{
+    color: var(--main-color); 
+}
+
+.hub{
+    color: var(--secondar-color); 
+}
+
+
+
+
+.navbar .nav-link.active {
+    color: #28a745 !important; 
+}
+img{
+    
+    width: 100%;
+    height: 250px;
+}
+.card{
+    overflow: hidden;
+}
+#weather img{
+    width: 60px;
+    height: 60px; 
+
+}
+
+.match-log{
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+.table thead th {
+    font-weight: 400;
+    color: #6c757d;
+    border-top: none;
+}
+.table td {
+    padding: 1rem 0.5rem;
+}
+.player-img { width: 35px; height: 35px; object-fit: cover; border-radius: 50%; }
+.nav-img{
+    width: 50px;
+    height: 50px;
+}
+.match-log{
+width:40px;
+height:40px;
+object-fit:contain;
+}
